@@ -2,7 +2,7 @@
 
 **Setup before recording**
 * PICO Emulator 6.3.1 running, app already installed.
-* Fresh state: `pico-cli app uninstall com.orbitaldesk.xr`, then reinstall, so the 3 starter tasks show.
+* Fresh state: `pico-cli app uninstall com.orbitaldesk.xr --yes`, then reinstall, so the 3 starter tasks show.
 * Notes empty.
 * Record the emulator window at 1080p with system audio and microphone. Keep the cursor visible.
 * Optional: push `orbitaldesk.env` for the live-Claude segment, or record that segment in mock
