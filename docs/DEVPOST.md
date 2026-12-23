@@ -89,6 +89,6 @@ the full agent loop works offline on the PICO Emulator. Add a key and the same p
 ---
 
 **Links (fill in before submitting):**
-* GitHub repo: `<repo URL>`
-* APK download (GitHub Release): `<release URL>`
+* GitHub repo: https://github.com/Domain25/OrbitalDeskXR
+* APK download (GitHub Release): https://github.com/Domain25/OrbitalDeskXR/releases/tag/v0.1.0
 * Demo video (YouTube, public): `<video URL>`

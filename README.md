@@ -4,6 +4,8 @@
 ![Unity 6.3 LTS](https://img.shields.io/badge/Unity-6000.3.31f1-black)
 ![PICO OS 6](https://img.shields.io/badge/PICO-OS%206%20Spatial-1f6feb)
 
+**[Download the APK (v0.1.0)](https://github.com/Domain25/OrbitalDeskXR/releases/download/v0.1.0/OrbitalDeskXR.apk)** · [Release notes](https://github.com/Domain25/OrbitalDeskXR/releases/tag/v0.1.0)
+
 **An AI-powered spatial workspace for PICO OS 6.** Three floating panels orbit your desk:
 an AI assistant that can *act* on your workspace, a persistent task orbit, and a focus timer with
 a scratchpad. Built with Unity 6.3 LTS in **PICO Spatial** mode for **PICO Space Pro**, and fully
@@ -74,8 +76,12 @@ these four verbs and at most four actions per reply, so a reply can never do any
    pico-cli emulator status          # wait for "ADB online: yes"
    ```
    *Or* launch it from the PICO Emulator app.
-2. **Install the APK** (from the Releases page, or `builds/OrbitalDeskXR/OrbitalDeskXR.apk` after building):
+2. **Download and install the APK** from the
+   [v0.1.0 release](https://github.com/Domain25/OrbitalDeskXR/releases/tag/v0.1.0)
+   (or use `builds/OrbitalDeskXR/OrbitalDeskXR.apk` after building it yourself):
    ```powershell
+   Invoke-WebRequest https://github.com/Domain25/OrbitalDeskXR/releases/download/v0.1.0/OrbitalDeskXR.apk -OutFile OrbitalDeskXR.apk
+   Get-FileHash OrbitalDeskXR.apk    # SHA-256 3938BDEEDB033238C74526FD6D82976C53877DC29BC7C0519A60CFDDEF9CABCE
    pico-cli app install OrbitalDeskXR.apk --replace
    ```
    Alternatives: `adb install -r OrbitalDeskXR.apk`, or drag the APK onto the emulator window.

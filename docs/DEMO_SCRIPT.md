@@ -18,7 +18,7 @@
 | **1:35-1:55** | Focus panel: **Pause**, **Resume**, preset **15 min**. Type into notes: `Can we ship the demo friday?` | "Focus mode with presets, and a scratchpad, for example a message I need to answer." |
 | **1:55-2:15** | AI panel: tap **Draft Reply**, and the reply appears and is saved to notes. Point at the mode badge **LIVE: CLAUDE** (or toggle it). | "Draft Reply answers that note. Live mode runs on Claude Opus 5.5 through the Messages API. With no key, a built-in mock speaks the same action protocol, so judges can test instantly." |
 | **2:15-2:30** | Dock: hide and show panels, **< Orbit**, **Reset View**. Relaunch the app quickly to show that tasks persist. | "Toggle panels, orbit them, reset the view, and everything is still here after a restart." |
-| **2:30-2:40** | End card: GitHub URL, *MIT licensed*, *Install: `pico-cli app install OrbitalDeskXR.apk`*, track names. | "OrbitalDeskXR: Unity on PICO Spatial, an agentic workflow, a frontier model. Install the APK and try it on the emulator in a minute." |
+| **2:30-2:40** | End card: `github.com/Domain25/OrbitalDeskXR`, *MIT licensed*, *Install: `pico-cli app install OrbitalDeskXR.apk`*, track names. | "OrbitalDeskXR: Unity on PICO Spatial, an agentic workflow, a frontier model. Install the APK and try it on the emulator in a minute." |
 
 **Recording tips**
 * Show the app **live inside the first 10 seconds**; no slides before it.
