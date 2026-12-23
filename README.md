@@ -4,7 +4,7 @@
 ![Unity 6.3 LTS](https://img.shields.io/badge/Unity-6000.3.31f1-black)
 ![PICO OS 6](https://img.shields.io/badge/PICO-OS%206%20Spatial-1f6feb)
 
-**[Download the APK (v0.1.0)](https://github.com/Domain25/OrbitalDeskXR/releases/download/v0.1.0/OrbitalDeskXR.apk)** · [Release notes](https://github.com/Domain25/OrbitalDeskXR/releases/tag/v0.1.0)
+**[Download the APK (v0.1.0)](https://github.com/Domain25/OrbitalDeskXR/releases/download/v0.1.0/OrbitalDeskXR.apk)** · [Release notes](https://github.com/Domain25/OrbitalDeskXR/releases/tag/v0.1.0) · **[Demo video (YouTube)](https://youtu.be/P_T3beUpPGs)**
 
 **An AI-powered spatial workspace for PICO OS 6.** Three floating panels orbit your desk:
 an AI assistant that can *act* on your workspace, a persistent task orbit, and a focus timer with
