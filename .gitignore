@@ -1,0 +1,35 @@
+Library/
+Temp/
+Logs/
+*.csproj
+*.slnx
+.vscode/
+
+# --- Secrets: never commit API keys -----------------------------------------
+.env
+*.env
+!.env.example
+orbitaldesk.env
+
+# --- Other Unity / build output -----------------------------------------------
+Obj/
+obj/
+Build/
+Builds/
+UserSettings/
+MemoryCaptures/
+# Unity crash-recovery scene backups
+Assets/_Recovery/
+Assets/_Recovery.meta
+# PICO Spatial export, regenerated on every build
+Assets/StreamingAssets/SpatialAdapterExport/
+Assets/StreamingAssets/SpatialAdapterExport.meta
+Recordings/
+*.sln
+*.user
+*.apk
+*.aab
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
